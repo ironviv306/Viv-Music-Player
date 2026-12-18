@@ -7,3 +7,4 @@ Place the exe in its own folder and when you open it, a music folder and playlis
 
 
 get it here: https://github.com/Ironviv306/Viv-Music-Player/releases/tag/1.1
+(download the .exe)
